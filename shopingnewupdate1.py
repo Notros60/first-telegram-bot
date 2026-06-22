@@ -10,7 +10,7 @@ from telegram.ext import (
     filters
 )
 
-TOKEN = os.getenv("TOKEN")
+TOKEN = "8863718248:AAFu3MCNPNaQ56jKl3LNXEacFjf2ymylcJ8"
 
 # --- DATABASE ---
 conn = sqlite3.connect("shop.db", check_same_thread=False)
